@@ -1,0 +1,14 @@
+Before implementing cache - it's good to ask following questions (to yourself/ to interviewer)
+
+1) as cache should be bounded, what type of eviction should we implement?
+
+- last added, LRU (last resently used),  MRU + LFU (hard to implement)
+
+2) should we maintain TTL ?
+
+- if yes, should it be expireAfterWrite / expireAfterUser ?
+
+3) optional - should we take loader (of data) into consideration?
+
+there is a potential question about thread-safety,
+but better start doing thread-safe cache from the start
